@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Collection</title>
+
+  <meta name="description" content="Коллекция постеров Кита Харинга">
+  <meta name="keywords" content="Collection, постеры, Кит Харинг">
+
+  <meta property="og:title" content="Collection" />
+  <meta property="og:description" content="Коллекция постеров Кита Харинга" />
+  <meta property="og:image" content="/assets/images/collection.jpg">
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://collection.ru/" />
+
+  <link rel="icon" type="image/png" href="/assets/favicons/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg" />
+  <link rel="shortcut icon" href="/assets/favicons/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png" />
+  <link rel="manifest" href="/assets/favicons/site.webmanifest" />
+
+  <meta name="apple-mobile-web-app-title" content="Collection">
+  <meta name="application-name" content="Collection">
+  <meta name="theme-color" content="#F3F3F3">
+
+  <link rel="stylesheet" href="styles/styles.min.css?ver=0">
+</head>
+
+<body class="body">
+  <header class="page-header js-pageHeader">
+    <div class="page-header__container">
+      <div class="page-header__left-block">
+        <a href="catalog.html" class="page-header__catalog">
+          <svg class="page-header__catalog-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#catalog"></use>
+          </svg>
+          <span class="page-header__span">Каталог</span>
+        </a>
+      </div>
+
+      <a href="index.html" class="page-header__logo">
+        <img src="assets/images/logo.svg" alt="logo" class="page-header__logo-img" />
+      </a>
+
+      <nav class="page-header__nav">
+        <a href="#" id="favorite-link" class="page-header__nav-btn">
+          <svg class="page-header__nav-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#heart"></use>
+          </svg>
+          <span class="page-header__span--mob">Избранное</span>
+          <span id="js-favoriteCounter" class="page-header__count">1</span>
+        </a>
+
+        <a href="#" id="cart-link" class="page-header__nav-btn">
+          <svg class="page-header__nav-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+          </svg>
+          <span class="page-header__span--mob">Корзина</span>
+          <span id="js-cartCounter" class="page-header__count">1</span>
+        </a>
+
+        <a href="registration.html" class="page-header__nav-btn">
+          <svg class="page-header__nav-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#log-in"></use>
+          </svg>
+
+          <svg class="page-header__nav-icon page-header__nav-icon--exit" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#log-out"></use>
+          </svg>
+          <span class="page-header__span--mob">Личный кабинет</span>
+        </a>
+      </nav>
+
+      <button type="button" class="page-header__nav-toggle" id="js-navToggle"></button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="breadcrumbs">
+      <!-- prettier-ignore -->
+      <a href="index.html" class="breadcrumbs__link">Главная</a>
+      <!-- prettier-ignore -->
+      <a href="catalog.html" class="breadcrumbs__link">Каталог</a>
+      <a href="#" class="breadcrumbs__link breadcrumbs__link-current">Постер Andy Mouse | 60-60 см</a>
+      <a href="index.html" class="breadcrumbs__link--mob">
+        <svg class="breadcrumbs__icon" width="24" height="24">
+          <use xlink:href="assets/icons/symbols.svg#arrow-left"></use>
+        </svg>
+      </a>
+    </div>
+    <article class="detail">
+      <div class="detail__container">
+        <!-- prettier-ignore -->
+        <div class="detail__poster-info poster-info">
+          <picture class="poster-info__picture" id="js-pictureOpen">
+            <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster3_mob.webp" />
+            <source media="(max-width: 767px)" srcset="assets/images/posters/poster3_mob.jpg" />
+            <source type="image/webp" srcset="assets/images/posters/poster3.webp" />
+            <img src="assets/images/posters/poster3.jpg" alt="Andy Mouse Green Orange" id="js-image" class="poster-info__img" />
+          </picture>
+
+          <h3 class="poster-info__title">Постер Andy Mouse <span class="poster-info__header-span">60-60 см</span>
+          </h3>
+
+          <div class="poster-info__description">
+            <form class="poster-info__form poster-form" id="js-addToCartForm">
+              <div class="poster-form__price">
+                <span class="js-price" data-product-price="1850">1850</span> ₽
+              </div>
+
+              <div class="radio poster-form__radio">
+                <label class="radio__item">
+                  <input class="radio__input" id="js-paperPoster" type="radio" name="poster-type" data-type-price="1850" value="paper-poster" checked="">
+                  <span class="radio__mark"></span>
+                  <span class="radio__label">Бумажный постер</span>
+                </label>
+
+                <label class="radio__item">
+                  <input class="radio__input" id="js-electronicPoster" type="radio" name="poster-type" data-type-price="350" value="electronic-poster">
+                  <span class="radio__mark"></span>
+                  <span class="radio__label">Электронный постер</span>
+                </label>
+              </div>
+
+              <div class="poster-form__count-picker count-picker js-count-picker">
+                <label class="count-picker__label" for="poster-count">Количество</label>
+                <div class="count-picker__box">
+                  <div class="count-picker__plus js-plus"></div>
+                  <input class="count-picker__count js-count" name="count" id="poster-count" type="text" value="1" inputmode="decimal">
+                  <div class="count-picker__minus js-minus"></div>
+                </div>
+              </div>
+
+              <div class="poster-form__form-footer">
+                <button type="button" class="poster-form__submit btn js-addToCart"></button>
+
+                <button type="button" class="poster-form__btn btn-svg js-addToFavorite">
+                  <svg width="24" height="24">
+                    <use xlink:href="assets/icons/symbols.svg#heart"></use>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <div class="poster-info__free-delivery">
+              <svg width="24" height="24">
+                <use xlink:href="assets/icons/symbols.svg#truck"></use>
+              </svg>
+              Бесплатная доставка
+            </div>
+
+
+          </div>
+        </div>
+
+        <div class="detail__description content">
+          <h5>Описание</h5>
+
+          <p>Энди Маус — серия шелкографических принтов, созданная американским художником Китом Харингом в 1986 году. Персонаж Энди Маус-это сплав диснеевского Микки Мауса и Энди Уорхола.</p>
+          <p>Серия состоит из четырех шелкографических принтов на тканой бумаге, подписанных и датированных карандашом Харингом и Уорхолом.</p>
+          <ul>
+            <li>Дата выхода серии 1986 год</li>
+            <li>Идейный вдохновитель — Энди Уорхол</li>
+            <li>Размер постера 60-60 см</li>
+          </ul>
+          <h2>Вся серия Andy Mouse 1986</h2>
+          <ol>
+            <li>Andy Mouse Green </li>
+            <li>Andy Mouse Orange</li>
+            <li>Andy Mouse Blue </li>
+            <li>Andy Mouse Yellow </li>
+            <li>Andy Mouse Green B</li>
+          </ol>
+        </div>
+
+        <div class="detail__slider series-slider">
+          <div class="series-slider__swiper swiper swiper--4s js-swiper-series">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide swiper-slide--green">
+                <!-- prettier-ignore -->
+                <article class="posters-slider__product-card product-card">
+                  <picture class="product-card__picture product-card__picture--s">
+                    <source type="image/webp" srcset="assets/images/posters/poster-amg.webp" />
+                    <img src="assets/images/posters/poster-amg.jpg" alt="Andy Mouse Green" class="product-card__img" />
+                  </picture>
+                  <div class="product-card__info">
+                    <div class="product-card__price">1 850 ₽</div>
+                    <div class="product-card__description">Постер | <span class="product-card__size">60-60 см</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn-svg btn-svg__favorite js-addToFavorite">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#heart"></use>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="btn-svg btn-svg__cart js-addToCart">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+                    </svg>
+                  </button>
+                </article>
+              </div>
+
+              <div class="swiper-slide swiper-slide--orange">
+                <!-- prettier-ignore -->
+                <article class="posters-slider__product-card product-card">
+                  <picture class="product-card__picture product-card__picture--s">
+                    <source type="image/webp" srcset="assets/images/posters/poster3.webp" />
+                    <img src="assets/images/posters/poster3.jpg" alt="Andy Mouse Green Orange" class="product-card__img" />
+                  </picture>
+                  <div class="product-card__info">
+                    <div class="product-card__price">1 850 ₽</div>
+                    <div class="product-card__description">Постер | <span class="product-card__size">60-60 см</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn-svg btn-svg__favorite js-addToFavorite">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#heart"></use>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="btn-svg btn-svg__cart js-addToCart">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+                    </svg>
+                  </button>
+                </article>
+              </div>
+
+              <div class="swiper-slide swiper-slide--blue-light">
+                <!-- prettier-ignore -->
+                <article class="posters-slider__product-card product-card">
+                  <picture class="product-card__picture product-card__picture--s">
+                    <source type="image/webp" srcset="assets/images/posters/poster-amb.webp" />
+                    <img src="assets/images/posters/poster-amb.jpg" alt="Andy Mouse Green Blue" class="product-card__img" />
+                  </picture>
+                  <div class="product-card__info">
+                    <div class="product-card__price">1 850 ₽</div>
+                    <div class="product-card__description">Постер | <span class="product-card__size">60-60 см</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn-svg btn-svg__favorite js-addToFavorite">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#heart"></use>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="btn-svg btn-svg__cart js-addToCart">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+                    </svg>
+                  </button>
+                </article>
+              </div>
+
+              <div class="swiper-slide swiper-slide--yellow">
+                <!-- prettier-ignore -->
+                <article class="posters-slider__product-card product-card">
+                  <picture class="product-card__picture product-card__picture--s">
+                    <source type="image/webp" srcset="assets/images/posters/poster-amy.webp" />
+                    <img src="assets/images/posters/poster-amy.jpg" alt="Andy Mouse Green Yellow" class="product-card__img" />
+                  </picture>
+                  <div class="product-card__info">
+                    <div class="product-card__price">1 850 ₽</div>
+                    <div class="product-card__description">Постер | <span class="product-card__size">60-60 см</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn-svg btn-svg__favorite js-addToFavorite">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#heart"></use>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="btn-svg btn-svg__cart js-addToCart">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+                    </svg>
+                  </button>
+                </article>
+              </div>
+
+              <div class="swiper-slide swiper-slide--green">
+                <!-- prettier-ignore -->
+                <article class="posters-slider__product-card product-card">
+                  <picture class="product-card__picture product-card__picture--s">
+                    <source type="image/webp" srcset="assets/images/posters/poster-amgb.webp" />
+                    <img src="assets/images/posters/poster-amgb.jpg" alt="Andy Mouse Green Green B" class="product-card__img" />
+                  </picture>
+                  <div class="product-card__info">
+                    <div class="product-card__price">1850 ₽</div>
+                    <div class="product-card__description">Постер | <span class="product-card__size">60-60 см</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn-svg btn-svg__favorite js-addToFavorite">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#heart"></use>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="btn-svg btn-svg__cart js-addToCart">
+                    <svg width="24" height="24">
+                      <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+                    </svg>
+                  </button>
+                </article>
+              </div>
+            </div>
+
+            <footer class="swiper-footer">
+              <button type="button" class="swiper-arrow-prev circle-arrow circle-arrow--right">
+                <svg class="circle-arrow__icon" width="4" height="7">
+                  <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+                </svg>
+              </button>
+
+              <button type="button" class="swiper-arrow-next circle-arrow">
+                <svg class="circle-arrow__icon" width="4" height="7">
+                  <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+                </svg>
+              </button>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer__spacer">
+      <img src="assets/images/logo.svg" alt="logo" class="page-footer__logo-img" />
+    </div>
+
+    <div class="page-footer__container">
+      <div class="page-footer__info">
+        <div class="page-footer__nav">
+          <div class="page-footer__nav-block">
+            <p class="page-footer__subtitle">Каталог</p>
+            <div class="page-footer__nav-list">
+              <a href="#" class="page-footer__nav-link">Коллекция 1982</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1986</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1987</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1988</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1989</a>
+            </div>
+          </div>
+          <div class="page-footer__nav-block">
+            <p class="page-footer__subtitle">Покупателю</p>
+            <div class="page-footer__nav-list">
+              <a href="#" class="page-footer__nav-link">Как сделать заказ</a>
+              <a href="#" class="page-footer__nav-link">Правила возврата</a>
+              <a href="#" class="page-footer__nav-link">Контакты</a>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer__right-block">
+          <p class="page-footer__subtitle">На&nbsp;связи</p>
+          <div class="page-footer__socials socials">
+            <a href="#" class="socials__link socials__link--bluelight" target="_blank" rel="nofollow noopener noreferrer">
+              <svg class="socials__icon" width="22" height="22">
+                <use xlink:href="assets/icons/symbols.svg#telegram"></use>
+              </svg>
+            </a>
+            <a href="#" class="socials__link socials__link--green" target="_blank" rel="nofollow noopener noreferrer">
+              <svg class="socials__icon" width="19" height="19">
+                <use xlink:href="assets/icons/symbols.svg#whatsapp"></use>
+              </svg>
+            </a>
+            <a href="#" class="socials__link socials__link--blue" target="_blank" rel="nofollow noopener noreferrer">
+              <svg class="socials__icon" width="23" height="13">
+                <use xlink:href="assets/icons/symbols.svg#vk"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="page-footer__bottom">
+        <a href="#" class="page-footer__documents-link">Политика конфиденциальности</a>
+        <a href="#" class="page-footer__documents-link">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="pp" id="js-imagePP">
+    <div class="pp__wrapper">
+      <div class="pp__sticky-close">
+        <button class="pp__x-btn x-btn js-ppCloseBtn">
+          <svg class="x-btn__icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#x"></use>
+          </svg>
+        </button>
+      </div>
+      <div class="pp__container">
+        <div class="pp__img-wrap">
+          <img alt="" src="#" id="js-image-insert" class="pp__img" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="scripts/jquery-3.7.1.min.js"></script>
+  <script src="scripts/swiper-bundle.min.js"></script>
+  <script src="scripts/main.min.js"></script>
+</body>
+
+</html>

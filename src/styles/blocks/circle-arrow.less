@@ -1,0 +1,34 @@
+.circle-arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    background-color: unset;
+    border: 0;
+    outline: 0;
+    width: 54px;
+    height: 54px;
+    stroke: @black;
+    color: @black;
+    background-color: @gray;
+    border-radius: 50%;
+    transition: .2s;
+
+    @media @bw1170 {
+        width: 40px;
+        height: 40px;
+    }
+
+    &--right {
+        transform: scale(-1, 1);
+    }
+
+    &.arrow--disabled {
+        stroke: #1111114D;
+    }
+}
+
+.arrow--disabled {
+    opacity: .3;
+    pointer-events: none;
+}

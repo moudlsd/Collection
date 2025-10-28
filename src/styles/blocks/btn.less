@@ -1,0 +1,46 @@
+.btn {
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 15px 10px;
+    border: none;
+    background-color: @blue;
+    outline: none;
+    color: @white;
+    font-family: @font1, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    overflow: hidden;
+    cursor: pointer;
+
+    @media @bw1170 {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    &:hover,
+    &[href]:hover {
+        background-color: @blue--hover;
+        color: @white;
+    }
+
+    &--reset {
+        background-color: transparent;
+        padding: 15px 0 15px;
+        border: 0;
+        color: @blue;
+
+        @media @bw768 {
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+    }
+}

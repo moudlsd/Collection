@@ -1,0 +1,40 @@
+.form {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 40px;
+
+        @media @bw1170 {
+            row-gap: 41px;
+        }
+
+        @media @bw768 {
+            row-gap: 24px;
+        }
+    }
+
+    &__field--w50,
+    &__group--w50,
+    &__submit--w50 {
+        width: calc(50% - 30px);
+
+        @media @bw1170 {
+            width: calc(50% - 20px);
+        }
+
+        @media @bw768 {
+            width: 100%;
+        }
+    }
+
+    &__check-list {
+        margin-bottom: 20px;
+        max-width: 790px;
+        width: 100%;
+
+        @media @bw768 {
+            margin-bottom: 0px;
+        }
+    }
+}

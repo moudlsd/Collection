@@ -1,0 +1,210 @@
+.field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    &--width {
+        max-width: 354px;
+
+        @media @bw768 {
+            max-width: 100%;
+        }
+    }
+                
+    &__input,
+    &__textarea {
+      box-sizing: border-box;
+      display: block;
+      width: 100%;
+      border: none;
+      border-radius: 0px;
+      background-color: transparent;
+      border-bottom: 1px solid #7A7A7A;
+      font-size: 16px;
+      line-height: 20px;
+
+      @media @bw1170 {
+        font-size: 14px;
+        line-height: 17px;
+      }
+    }
+
+    &__input {
+        height: unset;
+        padding: 8px 0px 5px;
+    }
+
+    &__textarea {
+        height: 150px;
+        padding: 8px 0px 5px;
+
+        @media @bw600 {
+          margin-top: 10px;
+        }
+    }
+    
+    &__title {
+        display: block;
+        margin: 0 0 13px;
+        color: @black;
+        font-size: 18px;
+        line-height: 25px;
+
+        @media @bw1170 {
+          margin-bottom: 20px;
+          font-size: 16px;
+          line-height: 20px;
+        }
+
+        @media @bw768 {
+            margin-bottom: 15px;
+        }
+    }
+
+    &__label {
+        display: block;
+        margin-bottom: 13px;
+        font-size: 18px;
+        line-height: 25px;
+        color: @black;
+
+        @media @bw1170 {
+            margin-bottom: 20px;
+            font-size: 16px;
+            line-height: 20px;
+        }
+
+        @media @bw768 {
+            margin-bottom: 15px;
+        }
+
+        &--zindex {
+            z-index: 99;
+        }
+
+        &.required {
+            &::after {
+                content: "*";
+                color: @red;
+                vertical-align: top;
+            }
+        }
+    }
+
+    &__select {
+        box-sizing: border-box;
+        display: block;
+        width: 100%;
+        height: unset;
+        padding: 8px 0 5px;
+        border: 0;
+        border-radius: 0px;
+        border-bottom: 1px solid #7a7a7a;
+        background-color: transparent;
+        font-size: 16px;
+        line-height: 20px;
+
+        @media @bw1170 {
+          font-size: 14px;
+          line-height: 17px;
+        }
+    }
+
+    &__date {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 251px;
+    }
+
+    &__date-inputs {
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        gap: 12px;
+        width: 100%;
+        height: unset;
+        pointer-events: none;
+    }
+
+    &__date-input {
+        box-sizing: border-box;
+        display: block;
+        width: 60px;
+        height: unset;
+        border: none;
+        border-bottom: 1px solid #7a7a7a;
+        padding: 8px 0 5px;
+        pointer-events: none;
+    }
+
+    &__date-picker {
+        box-sizing: border-box;
+        position: relative;
+        width: 100%;
+        max-width: 251px;
+        height: unset;
+        border: none;
+        border-radius: 0px;
+        opacity: 0;
+        cursor: pointer; 
+        padding: 8px 0 5px;
+    }
+
+    &__date-icon {
+        margin-left: 3px;
+    }
+
+    label.error,
+    span.error {
+        display: block;
+        margin: -1px 0 0;
+        padding-top: 6px;
+        border-top: 1px solid @red;
+        color: @red;
+        font-size: 14px;
+        line-height: 17px;
+        order: 3;
+    }
+
+    & .check .error {
+        border-top: 0;
+    }
+
+    &__check-password {
+        position: absolute;
+        bottom: -25px;
+        margin: 5px 0 0;
+        color: @red;
+        font-size: 14px;
+        line-height: 19px;
+    }
+
+    &__checks-list {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        @media @bw1170 {
+            gap: 21px 59px;
+            flex-direction: unset;
+            flex-wrap: wrap;
+            max-width: 470px;
+            width: 100%;
+        }
+
+        @media @bw768 {
+            gap: 14px 42px;
+            max-width: 275px;
+        }
+
+        &--columns {
+            @media @bw768 {
+                justify-content: space-between;
+            }
+        }
+    }
+}

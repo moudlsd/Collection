@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Collection</title>
+
+  <meta name="description" content="Коллекция постеров Кита Харинга">
+  <meta name="keywords" content="Collection, постеры, Кит Харинг">
+
+  <meta property="og:title" content="Collection" />
+  <meta property="og:description" content="Коллекция постеров Кита Харинга" />
+  <meta property="og:image" content="/assets/images/collection.jpg">
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://collection.ru/" />
+
+  <link rel="icon" type="image/png" href="/assets/favicons/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg" />
+  <link rel="shortcut icon" href="/assets/favicons/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png" />
+  <link rel="manifest" href="/assets/favicons/site.webmanifest" />
+
+  <meta name="apple-mobile-web-app-title" content="Collection">
+  <meta name="application-name" content="Collection">
+  <meta name="theme-color" content="#F3F3F3">
+
+  <link rel="stylesheet" href="styles/styles.min.css?ver=0">
+</head>
+
+<body class="body">
+  <header class="page-header js-pageHeader">
+    <div class="page-header__container">
+      <div class="page-header__left-block">
+        <a href="catalog.html" class="page-header__catalog">
+          <svg class="page-header__catalog-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#catalog"></use>
+          </svg>
+          <span class="page-header__span">Каталог</span>
+        </a>
+      </div>
+
+      <a href="index.html" class="page-header__logo">
+        <img src="assets/images/logo.svg" alt="logo" class="page-header__logo-img" />
+      </a>
+
+      <nav class="page-header__nav">
+        <a href="#" id="favorite-link" class="page-header__nav-btn">
+          <svg class="page-header__nav-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#heart"></use>
+          </svg>
+          <span class="page-header__span--mob">Избранное</span>
+          <span id="js-favoriteCounter" class="page-header__count">1</span>
+        </a>
+
+        <a href="#" id="cart-link" class="page-header__nav-btn">
+          <svg class="page-header__nav-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+          </svg>
+          <span class="page-header__span--mob">Корзина</span>
+          <span id="js-cartCounter" class="page-header__count">1</span>
+        </a>
+
+        <a href="registration.html" class="page-header__nav-btn">
+          <svg class="page-header__nav-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#log-in"></use>
+          </svg>
+
+          <svg class="page-header__nav-icon page-header__nav-icon--exit" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#log-out"></use>
+          </svg>
+          <span class="page-header__span--mob">Личный кабинет</span>
+        </a>
+      </nav>
+
+      <button type="button" class="page-header__nav-toggle" id="js-navToggle"></button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="home">
+      <section class="home__banner banner">
+        <div class="banner__container">
+          <picture class="banner__picture banner__picture--top">
+            <source media="(max-width: 767px)" srcset="assets/images/banner/banner-bkg_mob.svg" />
+            <img src="assets/images/banner/banner-bkg.svg" alt="" class="banner__img banner__img--top" />
+          </picture>
+
+          <picture class="banner__picture banner__picture--bottom">
+            <source media="(max-width: 767px)" srcset="assets/images/banner/banner-bkg-bottom_mob.svg" />
+            <img src="assets/images/banner/banner-bkg-bottom.svg" alt="" class="banner__img banner__img--bottom" />
+          </picture>
+
+          <div class="banner__slider">
+            <div class="banner__slide">
+              <!-- prettier-ignore -->
+              <article class="banner__collection-card collection-card">
+                <div class="collection-card__info">
+                  <p class="collection-card__title">Коллекция <span class="collection-card__title--big">1982</span>
+                  </p>
+                  <a href="#" class="collection-card__btn btn">Смотреть</a>
+                </div>
+                <picture class="collection-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/banner/82_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/banner/82_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/banner/82.webp" />
+                  <img src="assets/images/banner/82.jpg" alt="" class="collection-card__img" />
+                </picture>
+              </article>
+
+              <!-- prettier-ignore -->
+              <article class="banner__collection-card collection-card">
+                <div class="collection-card__info">
+                  <p class="collection-card__title">Коллекция <span class="collection-card__title--big">1986</span>
+                  </p>
+                  <a href="#" class="collection-card__btn btn">Смотреть</a>
+                </div>
+                <picture class="collection-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/banner/86_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/banner/86_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/banner/86.webp" />
+                  <img src="assets/images/banner/86.jpg" alt="" class="collection-card__img" />
+                </picture>
+              </article>
+
+              <!-- prettier-ignore -->
+              <article class="banner__collection-card banner__collection-card--active collection-card">
+                <div class="collection-card__info">
+                  <p class="collection-card__title">Коллекция <span class="collection-card__title--big">1987</span>
+                  </p>
+                  <a href="detail.html" class="collection-card__btn btn">Смотреть</a>
+                </div>
+                <picture class="collection-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/banner/87_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/banner/87_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/banner/87.webp" />
+                  <img src="assets/images/banner/87.jpg" alt="" class="collection-card__img" />
+                </picture>
+              </article>
+
+              <!-- prettier-ignore -->
+              <article class="banner__collection-card collection-card">
+                <div class="collection-card__info">
+                  <p class="collection-card__title">Коллекция <span class="collection-card__title--big">1988</span>
+                  </p>
+                  <a href="#" class="collection-card__btn btn">Смотреть</a>
+                </div>
+                <picture class="collection-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/banner/88_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/banner/88_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/banner/88.webp" />
+                  <img src="assets/images/banner/88.jpg" alt="" class="collection-card__img" />
+                </picture>
+              </article>
+
+              <!-- prettier-ignore -->
+              <article class="banner__collection-card collection-card">
+                <div class="collection-card__info">
+                  <p class="collection-card__title">Коллекция <span class="collection-card__title--big">1989</span>
+                  </p>
+                  <a href="#" class="collection-card__btn btn">Смотреть</a>
+                </div>
+                <picture class="collection-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/banner/89_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/banner/89_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/banner/89.webp" />
+                  <img src="assets/images/banner/89.jpg" alt="" class="collection-card__img" />
+                </picture>
+              </article>
+            </div>
+            <div class="banner__nav">
+              <div class="banner__nav-list">
+                <div class="banner__nav-item">82</div>
+                <div class="banner__nav-item">86</div>
+                <div class="banner__nav-item banner__nav-item--active">87</div>
+                <div class="banner__nav-item">88</div>
+                <div class="banner__nav-item">89</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home__article-preview article-preview">
+        <div class="article-preview__cover-wrap">
+          <figure class="article-preview__article-cover article-cover">
+            <picture class="article-cover__picture">
+              <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/about/keith-haring_mob.webp" />
+              <source media="(max-width: 767px)" srcset="assets/images/about/keith-haring_mob.jpg" />
+              <source type="image/webp" srcset="assets/images/about/keith-haring.webp" />
+              <img src="assets/images/about/keith-haring.jpg" alt="Keith Haring" class="article-cover__img" />
+            </picture>
+            <figcaption class="article-cover__figcaption">
+              <svg class="article-cover__icon" width="100" height="40">
+                <use xlink:href="assets/icons/symbols.svg#signature"></use>
+              </svg>
+              Кит Харинг, 1982&nbsp;г.
+            </figcaption>
+          </figure>
+
+          <a href="article.html" class="article-preview__btn btn">Читать статью</a>
+        </div>
+
+        <h2 class="article-preview__title section-title">Кит Харинг</h2>
+
+        <div class="article-preview__text-wrap">
+          <p class="article-preview__text">Застенчивый очкарик и гений поп-арта Кит Харинг родился 4 мая 1958 года в Пенсильвании.</p>
+          <p class="article-preview__text">История его жизни вписывается в представления о жизни гения поп-арта: родился, жил, творил, был гомосексуалистом и рано умер от СПИДа.</p>
+        </div>
+      </section>
+
+      <section class="home__posters-slider posters-slider">
+        <div class="posters-slider_container">
+          <h2 class="posters-slider__title section-title">Популярные постеры</h2>
+        </div>
+
+        <div class="posters-slider__swiper swiper swiper--5s js-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide swiper-slide--green">
+              <!-- prettier-ignore -->
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster3_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster3_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster3.webp" />
+                  <img src="assets/images/posters/poster3.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--orange">
+              <!-- prettier-ignore -->
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster4_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster4_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster4.webp" />
+                  <img src="assets/images/posters/poster4.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--yellow">
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster5_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster5_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster5.webp" />
+                  <img src="assets/images/posters/poster5.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--blue-light">
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster1_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster1_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster1.webp" />
+                  <img src="assets/images/posters/poster1.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--yellow">
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster2_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster2_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster2.webp" />
+                  <img src="assets/images/posters/poster2.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--green">
+              <!-- prettier-ignore -->
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster3_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster3_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster3.webp" />
+                  <img src="assets/images/posters/poster3.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--orange">
+              <!-- prettier-ignore -->
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster4_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster4_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster4.webp" />
+                  <img src="assets/images/posters/poster4.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--yellow">
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster5_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster5_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster5.webp" />
+                  <img src="assets/images/posters/poster5.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--blue-light">
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster1_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster1_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster1.webp" />
+                  <img src="assets/images/posters/poster1.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+
+            <div class="swiper-slide swiper-slide--yellow">
+              <article class="poster-card">
+                <picture class="poster-card__picture">
+                  <source media="(max-width: 767px)" type="image/webp" srcset="assets/images/posters/poster2_mob.webp" />
+                  <source media="(max-width: 767px)" srcset="assets/images/posters/poster2_mob.jpg" />
+                  <source type="image/webp" srcset="assets/images/posters/poster2.webp" />
+                  <img src="assets/images/posters/poster2.jpg" alt="Andy Mouse" class="poster-card__img" />
+                </picture>
+                <div class="poster-card__caption">Andy Mouse, 1986</div>
+              </article>
+            </div>
+          </div>
+
+          <div class="posters-slider__frame"></div>
+          <footer class="swiper-footer">
+            <button type="button" class="swiper-arrow-prev circle-arrow circle-arrow--right">
+              <svg class="circle-arrow__icon" width="4" height="7">
+                <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+              </svg>
+            </button>
+
+            <button type="button" class="swiper-arrow-next circle-arrow">
+              <svg class="circle-arrow__icon" width="4" height="7">
+                <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+              </svg>
+            </button>
+          </footer>
+        </div>
+
+
+      </section>
+
+      <section class="home__contacts contacts">
+        <h2 class="contacts__title section-title">Адреса магазинов</h2>
+        <div class="contacts__wrapper">
+          <div class="contacts__info">
+            <div class="contacts__info-item js-contacts__info-item contacts__info-item--active">
+              <div class="contacts__info-inner">
+                <p class="contacts__info-title">Pop Shop
+                  <br>«1987»
+                </p>
+                <div class="contacts__details">
+                  <p class="contacts__detail">Проспект Ленина, 121
+                    <br>
+                    <b>ЦУМ</b>, <span class="contacts__span--light">торговый центр</span>
+                  </p>
+                  <p class="contacts__detail contacts__detail--marker">Открыто до 21.00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contacts__info-item js-contacts__info-item">
+              <div class="contacts__info-inner">
+                <p class="contacts__info-title">Pop Shop
+                  <br>«Лающая собака»
+                </p>
+                <div class="contacts__details">
+                  <p class="contacts__detail">Проспект Ленина, 15
+                    <br>
+                    <b>999</b>, <span class="contacts__span--light">торговый центр</span>
+                  </p>
+                  <p class="contacts__detail contacts__detail--marker">Открыто до 21.00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contacts__map-container">
+            <div class="contacts__map contacts__map--active" id="js-contactsMap"></div>
+
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer__spacer">
+      <img src="assets/images/logo.svg" alt="logo" class="page-footer__logo-img" />
+    </div>
+
+    <div class="page-footer__container">
+      <div class="page-footer__info">
+        <div class="page-footer__nav">
+          <div class="page-footer__nav-block">
+            <p class="page-footer__subtitle">Каталог</p>
+            <div class="page-footer__nav-list">
+              <a href="#" class="page-footer__nav-link">Коллекция 1982</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1986</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1987</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1988</a>
+              <a href="#" class="page-footer__nav-link">Коллекция 1989</a>
+            </div>
+          </div>
+          <div class="page-footer__nav-block">
+            <p class="page-footer__subtitle">Покупателю</p>
+            <div class="page-footer__nav-list">
+              <a href="#" class="page-footer__nav-link">Как сделать заказ</a>
+              <a href="#" class="page-footer__nav-link">Правила возврата</a>
+              <a href="#" class="page-footer__nav-link">Контакты</a>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer__right-block">
+          <p class="page-footer__subtitle">На&nbsp;связи</p>
+          <div class="page-footer__socials socials">
+            <a href="#" class="socials__link socials__link--bluelight" target="_blank" rel="nofollow noopener noreferrer">
+              <svg class="socials__icon" width="22" height="22">
+                <use xlink:href="assets/icons/symbols.svg#telegram"></use>
+              </svg>
+            </a>
+            <a href="#" class="socials__link socials__link--green" target="_blank" rel="nofollow noopener noreferrer">
+              <svg class="socials__icon" width="19" height="19">
+                <use xlink:href="assets/icons/symbols.svg#whatsapp"></use>
+              </svg>
+            </a>
+            <a href="#" class="socials__link socials__link--blue" target="_blank" rel="nofollow noopener noreferrer">
+              <svg class="socials__icon" width="23" height="13">
+                <use xlink:href="assets/icons/symbols.svg#vk"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="page-footer__bottom">
+        <a href="#" class="page-footer__documents-link">Политика конфиденциальности</a>
+        <a href="#" class="page-footer__documents-link">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/jquery-3.7.1.min.js"></script>
+  <script src="scripts/swiper-bundle.min.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key="></script>
+  <script src="scripts/main.min.js"></script>
+</body>
+
+</html>

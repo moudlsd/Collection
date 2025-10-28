@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+    @@include('blocks/head.html')
+    <body class="body">
+        @@include('blocks/page-header.html')
+
+        <main class="main">
+            <div class="breadcrumbs">
+                <!-- prettier-ignore -->
+                @@loop('blocks/breadcrumbs.html', [
+                  {
+                    "link": "index.html",
+                    "name": "Главная"
+                  }
+                ])
+                <!-- prettier-ignore -->
+                @@loop('blocks/breadcrumbs.html', [
+                  {
+                    "link": "catalog.html",
+                    "name": "Каталог"
+                  }
+                ])
+                <a href="#" class="breadcrumbs__link breadcrumbs__link-current">Постер Andy Mouse | 60-60 см</a>
+                <a href="index.html" class="breadcrumbs__link--mob">
+                    <svg class="breadcrumbs__icon" width="24" height="24">
+                        <use xlink:href="assets/icons/symbols.svg#arrow-left"></use>
+                    </svg>
+                </a>
+            </div>
+            <article class="detail">
+                <div class="detail__container">
+                    <!-- prettier-ignore -->
+                    @@include('blocks/poster-info.html', {
+                        "class": "detail__poster-info",
+                        "img": "assets/images/posters/poster3.jpg",
+                        "img_webp": "assets/images/posters/poster3.webp",
+                        "img_mob": "assets/images/posters/poster3_mob.jpg",
+                        "img_mob_webp": "assets/images/posters/poster3_mob.webp",
+                        "alt": "Andy Mouse Green Orange",
+                        "title": "Andy Mouse",
+                        "size": "60-60",
+                        "price": "1 850"
+                    })
+
+                    <div class="detail__description content">
+                        <h5>Описание</h5>
+
+                        <p>Энди Маус — серия шелкографических принтов, созданная американским художником Китом Харингом в 1986 году. Персонаж Энди Маус-это сплав диснеевского Микки Мауса и Энди Уорхола.</p> 
+                        <p>Серия состоит из четырех шелкографических принтов на тканой бумаге, подписанных и датированных карандашом Харингом и Уорхолом.</p>
+                        <ul>
+                            <li>Дата выхода серии 1986 год</li>
+                            <li>Идейный вдохновитель —  Энди Уорхол</li>
+                            <li>Размер постера 60-60 см</li>
+                        </ul>
+                        <h2>Вся серия Andy Mouse 1986</h2>
+                        <ol>
+                            <li>Andy Mouse Green </li>
+                            <li>Andy Mouse Orange</li>
+                            <li>Andy Mouse Blue </li>
+                            <li>Andy Mouse Yellow </li>
+                            <li>Andy Mouse Green B</li>
+                        </ol>
+                    </div>
+
+                    @@include('blocks/series-slider.html', {"class": "detail__slider"})
+                </div>
+            </article>
+        </main>
+
+        @@include('blocks/page-footer.html')
+
+        @@include('blocks/image-pp.html')
+
+
+        <script src="scripts/jquery-3.7.1.min.js"></script>
+        <script src="scripts/swiper-bundle.min.js"></script>
+        <script src="scripts/main.min.js"></script>
+    </body>
+</html>

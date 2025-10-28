@@ -1,0 +1,22 @@
+<article class="@@class product-card">
+    <picture class="product-card__picture product-card__picture--s">
+        <source type="image/webp" srcset="@@img_webp" />
+        <img src="@@img" alt="@@alt" class="product-card__img" />
+    </picture>
+    <div class="product-card__info">
+        <div class="product-card__price">@@price ₽</div>
+        <div class="product-card__description">Постер | <span class="product-card__size">@@size см</span></div>
+    </div>
+
+    <button type="button" class="btn-svg btn-svg__favorite js-addToFavorite">
+        <svg width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#heart"></use>
+        </svg>
+    </button>
+
+    <button type="button" class="btn-svg btn-svg__cart js-addToCart">
+        <svg width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#shopping-cart"></use>
+        </svg>
+    </button>
+</article>
